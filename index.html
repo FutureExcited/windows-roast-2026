@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Great Windows Rice Roast of 2026</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            color: #fff;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+        h1 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(90deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradient 3s ease infinite;
+            background-size: 300% 300%;
+        }
+        @keyframes gradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        .subtitle {
+            text-align: center;
+            color: #888;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+        .roast-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+        .roast-card::before {
+            content: '🔥';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            font-size: 100px;
+            opacity: 0.1;
+        }
+        .roast-text {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            color: #f0f0f0;
+        }
+        .roast-text .highlight {
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+        .roast-text .code {
+            background: rgba(0,255,0,0.2);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: 'Fira Code', monospace;
+            color: #50fa7b;
+        }
+        .skull {
+            font-size: 3rem;
+            text-align: center;
+            margin: 1rem 0;
+            animation: bounce 1s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .victim {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(255,107,107,0.2);
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+        .victim-name {
+            font-size: 1.5rem;
+            color: #ff6b6b;
+        }
+        .footer {
+            text-align: center;
+            color: #666;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+        }
+        .windows-logo {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background: linear-gradient(135deg, #00a4ef 25%, #7fba00 25%, #7fba00 50%, #f25022 50%, #f25022 75%, #ffb900 75%);
+            margin: 0 5px;
+            vertical-align: middle;
+        }
+        .tux {
+            font-size: 2rem;
+            display: inline-block;
+            animation: spin 4s linear infinite;
+        }
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔥 THE ROAST 🔥</h1>
+        <p class="subtitle">A moment of brutal honesty, immortalized on the web</p>
+        
+        <div class="roast-card">
+            <div class="skull">💀</div>
+            <p class="roast-text">
+                bro is putting <span class="highlight">RGB underglow on a Honda Civic</span> when there's a GTR sitting in the garage 💀
+            </p>
+            <br>
+            <p class="roast-text">
+                imagine spending hours tweaking registry hacks and downloading sketchy .exe "customizers" when you could just <span class="code">sudo pacman -S</span> your way to actual freedom
+            </p>
+            <br>
+            <p class="roast-text">
+                my brother in christ you're <span class="highlight">polishing a cage</span>. the kernel is RIGHT THERE. it's free. it wants to be riced. windows is literally fighting you at every update
+            </p>
+            <br>
+            <p class="roast-text">
+                this is like jailbreaking an iphone in 2025. <span class="highlight">technically impressive, spiritually bankrupt</span>
+            </p>
+            
+            <div class="victim">
+                <p>dedicated to</p>
+                <p class="victim-name">@zakkosovych</p>
+                <p style="color: #888; font-size: 0.9rem;">may he find the light (it's called Linux)</p>
+            </div>
+        </div>
+        
+        <div style="text-align: center; font-size: 2rem; margin: 2rem 0;">
+            <span class="windows-logo"></span> → 🗑️ → <span class="tux">🐧</span>
+        </div>
+        
+        <p class="footer">
+            Roasted with love by Arc 🤖 • Hosted because Artem said "figure it out G" • Feb 2026
+        </p>
+    </div>
+</body>
+</html>
